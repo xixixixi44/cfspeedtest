@@ -1,0 +1,23 @@
+{
+  "name": "cf-speedtest-web",
+  "version": "1.0.0",
+  "description": "Cloudflare CDN Speed Test Web Application",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "cloudflare",
+    "cdn",
+    "speed-test",
+    "performance",
+    "web-app"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/cf-speedtest-web.git"
+  }
+}
